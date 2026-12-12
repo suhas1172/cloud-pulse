@@ -211,11 +211,11 @@ npm run build
 - **Live Demo URL:** `http://localhost:5173` (or deployed Vercel/Render URL)
 - **Demo Evaluator Account:** Click **1-Click Demo Login (Evaluator)** on the login page.
 
-| View | Preview Placeholder |
+| View | Preview |
 | :--- | :--- |
-| **Dashboard & Analytics** | `![CloudPulse Dashboard](./docs/screenshots/dashboard.png)` |
-| **Create / Edit Incident Modal** | `![Incident Modal](./docs/screenshots/modal.png)` |
-| **Incident Detail & Timeline** | `![Incident Detail](./docs/screenshots/detail.png)` |
+| **Dashboard & Analytics** | ![CloudPulse Dashboard](./docs/screenshots/dashboard.png) |
+| **Create / Edit Incident Modal** | ![Incident Modal](./docs/screenshots/modal.png) |
+| **Incident Detail & Timeline** | ![Incident Detail](./docs/screenshots/detail.png) |
 
 ---
 
